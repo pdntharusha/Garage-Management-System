@@ -1,59 +1,66 @@
-# Garage Management System 1.0 🚗🔧
+<div align="center">
 
-A Garage Management System built using ASP.NET and C#. This application helps in managing vehicle registrations, customer registrations, bill payments, and vehicle details efficiently through a Windows Forms interface.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:ef4444,100:0d1117&height=200&section=header&text=Garage%20Management&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Version%201.0%20%E2%80%A2%20C%23%20Windows%20Forms&descAlignY=58&descSize=16" width="100%"/>
 
-## Features ✨
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=ef4444&center=true&vCenter=true&width=600&lines=Vehicles%20%F0%9F%9A%97;Customers%20%F0%9F%91%A4;Billing%20%F0%9F%92%B3;Service%20history%20%F0%9F%94%A7" alt="typing"/></a>
 
-- **Vehicle Registration**: Register new vehicles with detailed information. 🚙
-- **Customer Registration**: Manage customer data, including contact details. 👤
-- **Bill Payments**: Handle billing and payment processing. 💳
-- **Vehicle Details**: Add and update vehicle information such as make, model, and service history. 🛠️
+<br/>
 
-## Technologies Used 💻
+<img src="https://img.shields.io/badge/C%23-512bd4?style=for-the-badge&logo=dotnet&logoColor=white"/>
+<img src="https://img.shields.io/badge/.NET%20Framework-5c2d91?style=for-the-badge&logo=dotnet&logoColor=white"/>
+<img src="https://img.shields.io/badge/Windows%20Forms-0078d4?style=for-the-badge&logo=windows&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL%20Server-cc2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
 
-- **ASP.NET**: For backend development and business logic.
-- **C#**: The programming language used for development.
-- **Windows Forms**: For the user interface.
-- **SQL Server**: (Optional) For storing and managing data. (not completely implemented yet)
+</div>
 
-  
-## Getting Started 🚀
+## ✨ About
 
-### Prerequisites
+**Garage Management 1.0** is a desktop app built with **C# Windows Forms** that makes garage operations more organised: register vehicles and customers, record services and handle bill payments in one place.
 
-- Visual Studio or any C# compatible IDE
-- .NET Framework installed
-- SQL Server 
+## 🚀 Features
 
-### Installation
+- 🔐 **Login** screen (with *show password*)
+- 🚙 **Vehicle registration** — licence plate, manufacturer, colour, engine & fuel type, mileage, insurance info
+- 👤 **Customer registration** — name, ID number, gender, address, contact info, vehicles owned
+- 🛠️ **Service & maintenance** — date of service and additional notes
+- 💳 **Bill payments** — billing ID, invoice number, billing email
+- 📊 **View details** of customers, vehicles and payments
 
-1. Clone the repository:
-    ```bash
-    git clone https://github.com/pdntharusha/Garage-Management-System.git
-    ```
+> 🗄️ SQL Server storage is optional and not fully implemented yet.
 
-2. Open the solution file (`.sln`) in Visual Studio.
+## 🛠️ Getting started
 
-3. Build and run the project.
+**Requirements:** Visual Studio, .NET Framework (SQL Server optional)
 
-4. Username - admin , Password - admin
-
-## Usage 🖥️
-
-- Launch the application using Windows Forms.
-- Use the navigation menu to manage vehicles, customers, and billing.
-
-## Contributing 🤝
-
-Contributions are welcome! Please fork this repository and submit a pull request.
-
-## License 📜
-
-This project is licensed under the MIT License. See the `LICENSE` file for details.
-
-## Contact 📧
-
-For any inquiries, please contact [Pdntharusha@gmail.com].
+```bash
+git clone https://github.com/pdntharusha/Garage-Management-System.git
 ```
 
-Feel free to replace placeholders with your actual information and adjust as needed!
+1. Open `WindowsFormsApp1.sln` in Visual Studio.
+2. Build and run (**F5**).
+3. Log in with **Username:** `admin` · **Password:** `admin`
+
+## 📁 Project structure
+
+```
+Garage-Management-System/
+├── WindowsFormsApp1.sln
+└── WindowsFormsApp1/
+    ├── Program.cs
+    ├── Form1.cs … Form7.cs   # login, menu, customers, vehicles, payments, details
+    └── Properties/
+```
+
+---
+
+<div align="center">
+
+### 👨‍💻 Author
+
+**Nimesh Tharusha** · [@pdntharusha](https://github.com/pdntharusha) · 📧 pdntharusha@gmail.com
+
+Released under the [MIT License](LICENSE).
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:ef4444,100:0d1117&height=110&section=footer" width="100%"/>
+
+</div>
